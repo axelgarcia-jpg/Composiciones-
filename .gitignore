@@ -1,0 +1,12 @@
+# .NET / C# / Visual Studio / VS Code
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+.DS_Store
+Thumbs.db
